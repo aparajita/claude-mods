@@ -1,0 +1,5 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "Aparajita Fishman" },
+  "plugins": [{ "name": "context-meter", "source": "./context-meter" }]
+}

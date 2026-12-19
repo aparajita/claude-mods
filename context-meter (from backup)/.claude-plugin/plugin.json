@@ -1,0 +1,6 @@
+{
+  "name": "context-meter",
+  "version": "0.1.0",
+  "description": "Shows the context window usage above the prompt, colored by fill",
+  "types": "./types/index.d.ts"
+}
